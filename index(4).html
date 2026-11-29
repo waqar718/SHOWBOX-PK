@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#20212b">
+  <title>Showbox - Movies & Entertainment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">SHOW<span>BOX</span></a>
+
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#movies">Movies</a>
+      <a href="#series">TV Series</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="search" id="searchInput"
+        placeholder="Search movies...">
+      <button id="searchBtn">Search</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="tag">ENTERTAINMENT</span>
+        <h1>Discover Your Next Favorite</h1>
+        <p>
+          Explore movies and TV shows in one place.
+        </p>
+        <a href="#movies" class="primary-btn">
+          Explore Movies
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="movies">
+      <div class="section-heading">
+        <h2>Popular Movies</h2>
+        <span>Explore Now</span>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+        <p class="loading">Loading movies...</p>
+      </div>
+    </section>
+
+    <section class="section" id="series">
+      <div class="section-heading">
+        <h2>TV Series</h2>
+      </div>
+      <div class="movie-grid" id="seriesGrid">
+        <p class="loading">TV shows will appear here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>SHOWBOX</h2>
+    <p>Movies & Entertainment</p>
+    <p>© 2026 Showbox. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
